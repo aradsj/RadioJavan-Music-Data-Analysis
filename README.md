@@ -35,3 +35,22 @@ Exploratory Data Analysis (EDA) on Radio Javan's top songs data, focused on feat
 
 ```bash
 pip install pandas numpy matplotlib seaborn scikit-learn scipy jupyter
+
+Execution
+Clone the repository:
+
+Bash
+
+git clone [https://github.com/YOUR_USERNAME/RadioJavan-Music-Data-Analysis.git](https://github.com/YOUR_USERNAME/RadioJavan-Music-Data-Analysis.git)
+cd RadioJavan-Music-Data-Analysis
+Run the Notebook:
+
+Bash
+
+jupyter notebook P1.ipynb
+Execute cells in P1.ipynb sequentially to see the analysis and the recommender system logic.
+
+📂 File Structure
+P1.ipynb: Main Jupyter Notebook containing all code for EDA and the recommender system.
+
+RadioJavan_Top.csv: Raw dataset of top Radio Javan songs and their audio features.
